@@ -1,0 +1,24 @@
+Round 3 of "Fight against Float" is ready! Keeping our ~1.3x daily pace, Round 3 (v0.3) pushes our pure Python stdlib integer-exact solver to 4.49x and 5.04x faster than float64 on a single CPU core, with strictly 0 rounding drift.
+
+
+
+Measured results (Float64 vs. Round 2 vs. Round 3):
+
+1D Thermal Pipe (100,000 steps):
+▸ 349.3 ms -> 110.7 ms (R2) -> 77.8 ms (R3)
+▸ Result: 1.42x faster than R2 | 4.49x faster than Float64 | Drift: 0
+
+2D Chip Heat Grid (2,500 steps):
+▸ 237.7 ms -> 56.2 ms (R2) -> 47.2 ms (R3)
+▸ Result: 1.19x faster than R2 | 5.04x faster than Float64 | Drift: 0
+
+
+
+What changed in Round 3 (still 0 external libraries, verified with 0 sorry in Lean 4):
+▸ Unrolled the inner sweeps directly into CPython local function registers (LOAD_FAST)
+▸ Eliminated inner loop iteration overhead while keeping 3.94x and 3.77x memory savings
+
+Built together with Gemini as my AI engineering and Lean 4 formalization partner. Every round has its own repo so anyone can verify the numbers in 5 seconds.
+
+Link to the Round 3 repo is in the first comment!
+#AI #Python #Benchmarking #PerformanceEngineering #Lean4
