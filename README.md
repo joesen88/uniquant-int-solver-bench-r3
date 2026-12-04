@@ -1,6 +1,6 @@
 # Integer-Exact Packed Solver Benchmark - Round 3 (v0.3)
 
-Day 3 of our 20-round daily benchmark series comparing standard `float64` stencil solvers against our **integer-exact solver** (0 conservation drift), backed by a machine-checked **Lean 4 proof (0 sorry)**.
+Day 3 of our benchmark series comparing standard `float64` stencil solvers against our **integer-exact solver** (0 conservation drift), backed by a machine-checked **Lean 4 proof (0 sorry)**.
 
 ## Measured Results (Round 3 vs. Round 2 & Float64 - Single CPU Core, Pure Python Stdlib)
 
